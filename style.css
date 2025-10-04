@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+
+/* ======================================================================
+Header section styling
+=========================================================================*/
+.navbar {
+  z-index: 100;
+  padding: 10px 0;
+  background-color: #ffffff;
+  border-radius: 0;
+  border: none;
+  margin: 0;
+  box-shadow: 0px 0px 20px 0px rgba(7, 20, 52, 0.1);
+}
+.navbar-brand > img {
+  display: block;
+  height: 60px;
+}
+.nav .nav-link {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 31px;
+  padding: 28px 15px;
+  color: #232323;
+}
+.attr-box ul {
+  display: flex;
+  /* height: 20vh; */
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding-top: 20px;
+  list-style: none;
+}
+.attr-box ul .dropdown a {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  background-color: black;
+  padding: 15px;
+  border-radius: 50%;
+}
+.attr-box ul a i {
+  font-size: 20px;
+  color: white;
+}
+.attr-box ul .badge {
+  position: absolute;
+  top: 2px;
+  right: -8px;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 24px;
+  color: white;
+  background-color: #e7272d;
+  border-radius: 50%;
+}
+
+.attr-box ul .button a {
+  width: 200px;
+  height: 60px;
+  color: #ffffff;
+  background-color: #e7272d;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 31px;
+  padding: 15px 40px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.attr-box ul .button a:hover{
+ background-color: #232323;
+ 
+}
